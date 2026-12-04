@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-04T07:30:04Z",
+  "generated": "2026-12-04T08:30:04Z",
   "images": [
     {
       "repo": "actuator",
       "tag": "v1",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 122,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 114,
       "counts": {
         "CRITICAL": 3,
-        "HIGH": 119
+        "HIGH": 111
       },
       "fixable": [
         "CVE-2025-6020",
@@ -23,11 +23,11 @@
       "repo": "libertas/epub-converter",
       "tag": "0.1",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 203,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 195,
       "counts": {
         "CRITICAL": 11,
-        "HIGH": 192
+        "HIGH": 184
       },
       "fixable": [
         "CVE-2025-6020",
@@ -44,11 +44,11 @@
       "repo": "libertas/epub-converter",
       "tag": "0.1.1",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 203,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 195,
       "counts": {
         "CRITICAL": 11,
-        "HIGH": 192
+        "HIGH": 184
       },
       "fixable": [
         "CVE-2025-6020",
@@ -65,12 +65,14 @@
       "repo": "libertas/library-search",
       "tag": "0.1",
       "os": "debian 13.7",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 55,
       "counts": {
         "HIGH": 55
       },
       "fixable": [
+        "CVE-2026-107494",
+        "CVE-2026-124709",
         "CVE-2026-124851",
         "CVE-2026-85091"
       ]
@@ -79,7 +81,7 @@
       "repo": "libertas/manuals-fetcher",
       "tag": "0.1",
       "os": "debian 13.7",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 75,
       "counts": {
         "HIGH": 75
@@ -93,6 +95,7 @@
         "CVE-2026-102998",
         "CVE-2026-102999",
         "CVE-2026-103000",
+        "CVE-2026-107494",
         "CVE-2026-115572",
         "CVE-2026-115580",
         "CVE-2026-115585",
@@ -103,6 +106,7 @@
         "CVE-2026-119207",
         "CVE-2026-119208",
         "CVE-2026-119209",
+        "CVE-2026-124709",
         "CVE-2026-124851",
         "CVE-2026-59935",
         "CVE-2026-59936",
@@ -113,7 +117,7 @@
       "repo": "libertas/manuals-fetcher",
       "tag": "0.2",
       "os": "debian 13.7",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 75,
       "counts": {
         "HIGH": 75
@@ -127,6 +131,7 @@
         "CVE-2026-102998",
         "CVE-2026-102999",
         "CVE-2026-103000",
+        "CVE-2026-107494",
         "CVE-2026-115572",
         "CVE-2026-115580",
         "CVE-2026-115585",
@@ -137,6 +142,7 @@
         "CVE-2026-119207",
         "CVE-2026-119208",
         "CVE-2026-119209",
+        "CVE-2026-124709",
         "CVE-2026-124851",
         "CVE-2026-59935",
         "CVE-2026-59936",
@@ -147,7 +153,7 @@
       "repo": "libertas/manuals-fetcher",
       "tag": "0.3",
       "os": "debian 13.7",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 75,
       "counts": {
         "HIGH": 75
@@ -161,6 +167,7 @@
         "CVE-2026-102998",
         "CVE-2026-102999",
         "CVE-2026-103000",
+        "CVE-2026-107494",
         "CVE-2026-115572",
         "CVE-2026-115580",
         "CVE-2026-115585",
@@ -171,6 +178,7 @@
         "CVE-2026-119207",
         "CVE-2026-119208",
         "CVE-2026-119209",
+        "CVE-2026-124709",
         "CVE-2026-124851",
         "CVE-2026-59935",
         "CVE-2026-59936",
@@ -181,12 +189,14 @@
       "repo": "libertas/manuals-verify",
       "tag": "0.1",
       "os": "debian 13.7",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 55,
       "counts": {
         "HIGH": 55
       },
       "fixable": [
+        "CVE-2026-107494",
+        "CVE-2026-124709",
         "CVE-2026-124851",
         "CVE-2026-85091"
       ]
@@ -195,11 +205,11 @@
       "repo": "patch-demo",
       "tag": "v1",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 98,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 90,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 96
+        "HIGH": 88
       },
       "fixable": [
         "CVE-2025-6020",
@@ -214,11 +224,11 @@
       "repo": "patch-demo",
       "tag": "v2",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 98,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 90,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 96
+        "HIGH": 88
       },
       "fixable": [
         "CVE-2025-6020",
@@ -233,11 +243,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-1818",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 98,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 90,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 96
+        "HIGH": 88
       },
       "fixable": [
         "CVE-2025-6020",
@@ -252,11 +262,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-1832",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 98,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 90,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 96
+        "HIGH": 88
       },
       "fixable": [
         "CVE-2025-6020",
@@ -271,11 +281,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-1845",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 98,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 90,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 96
+        "HIGH": 88
       },
       "fixable": [
         "CVE-2025-6020",
@@ -290,11 +300,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-2052",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 96,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 88,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 94
+        "HIGH": 86
       },
       "fixable": [
         "CVE-2025-6020",
@@ -308,11 +318,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-2306",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 96,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 88,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 94
+        "HIGH": 86
       },
       "fixable": [
         "CVE-2025-6020",
@@ -326,11 +336,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-2321",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 96,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 88,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 94
+        "HIGH": 86
       },
       "fixable": [
         "CVE-2025-6020",
@@ -344,11 +354,11 @@
       "repo": "patch-demo",
       "tag": "v20261104-2332",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 95,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 87,
       "counts": {
         "CRITICAL": 2,
-        "HIGH": 93
+        "HIGH": 85
       },
       "fixable": [
         "CVE-2025-47273",
@@ -361,7 +371,7 @@
       "repo": "pgbackup",
       "tag": "v1",
       "os": "alpine 3.24.3",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:01 UTC",
       "total": 59,
       "counts": {
         "CRITICAL": 1,
@@ -429,11 +439,11 @@
       "repo": "pi-desktop",
       "tag": "v1",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:02 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -544,11 +554,11 @@
       "repo": "pi-desktop",
       "tag": "v2",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:02 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -659,11 +669,11 @@
       "repo": "pi-desktop",
       "tag": "v3",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -774,11 +784,11 @@
       "repo": "pi-desktop",
       "tag": "v4",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:02 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -889,11 +899,11 @@
       "repo": "pi-desktop",
       "tag": "v5",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -1004,11 +1014,11 @@
       "repo": "pi-desktop",
       "tag": "v7",
       "os": "debian 12.15",
-      "scanned": "2026-12-04 07:00 UTC",
-      "total": 324,
+      "scanned": "2026-12-04 08:01 UTC",
+      "total": 316,
       "counts": {
         "CRITICAL": 17,
-        "HIGH": 307
+        "HIGH": 299
       },
       "fixable": [
         "CVE-2025-6020",
@@ -1119,7 +1129,7 @@
       "repo": "ubuntu-demo",
       "tag": "v1",
       "os": "ubuntu 24.04",
-      "scanned": "2026-12-04 07:00 UTC",
+      "scanned": "2026-12-04 08:02 UTC",
       "total": 0,
       "counts": {},
       "fixable": []
